@@ -1,3 +1,3 @@
 # Funktionen für den Notenrechner
-def durschnitt(noten):
+def durchschnitt(noten):
     return sum(noten) / len(noten)
